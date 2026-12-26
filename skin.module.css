@@ -1,0 +1,253 @@
+/* One root, including menus rendered into body. The second selector takes precedence
+   over the installed Coding-only Studio skin without replacing its layout. */
+@media (forced-colors: none) {
+	:root.active,
+	html:root.active:has([data-coding-app]) {
+		color-scheme: var(--prism-scheme);
+		--prism-line: color-mix(in oklch, var(--prism-ink) 18%, var(--prism-base));
+		--prism-edge: color-mix(in oklch, var(--prism-ink) 48%, var(--prism-base));
+		--prism-mark: color-mix(in oklch, var(--prism-accent) 13%, var(--prism-base));
+		--prism-over: color-mix(in oklch, var(--prism-ink) 8%, var(--prism-panel));
+		--prism-down: color-mix(in oklch, var(--prism-ink) 13%, var(--prism-panel));
+		--prism-key-hover: color-mix(in oklch, var(--prism-ink) 15%, var(--prism-accent));
+		--prism-key-down: color-mix(in oklch, var(--prism-ink) 27%, var(--prism-accent));
+		--semantic-font-family-ui: var(--prism-ui);
+		--semantic-font-family-prose: var(--prism-text);
+		--semantic-font-family-code: var(--prism-mono);
+		--semantic-dimension-radius-default: var(--prism-radius);
+		--semantic-dimension-radius-small: calc(0.56 * var(--prism-radius));
+		--semantic-dimension-radius-medium: var(--prism-radius);
+		--semantic-dimension-radius-large: calc(1.35 * var(--prism-radius));
+		--semantic-color-background-canvas: var(--prism-base);
+		--semantic-color-background-surface: var(--prism-panel);
+		--semantic-color-background-activity: var(--prism-mark);
+		--semantic-color-background-skeleton: var(--prism-line);
+		--semantic-color-background-fill-secondary: var(--prism-panel);
+		--semantic-color-background-fill-secondary-hover: var(--prism-over);
+		--semantic-color-background-fill-secondary-active: var(--prism-down);
+		--semantic-color-background-fill-ghost-hover: var(--prism-mark);
+		--semantic-color-background-fill-ghost-active: var(--prism-down);
+		--semantic-color-background-fill-ghost-neutral-hover: color-mix(in oklch, var(--prism-ink) 8%, transparent);
+		--semantic-color-background-fill-ghost-neutral-active: color-mix(in oklch, var(--prism-ink) 13%, transparent);
+		--semantic-color-background-fill-inverse: var(--prism-ink);
+		--semantic-color-background-fill-inverse-hover: var(--prism-muted);
+		--semantic-color-background-fill-inverse-active: var(--prism-accent);
+		--semantic-color-background-fill-primary: var(--prism-accent);
+		--semantic-color-background-fill-primary-hover: var(--prism-key-hover);
+		--semantic-color-background-fill-primary-active: var(--prism-key-down);
+		--semantic-color-background-fill-primary-neutral: var(--prism-muted);
+		--semantic-color-background-fill-primary-neutral-hover: var(--prism-ink);
+		--semantic-color-background-fill-primary-neutral-active: var(--prism-accent);
+		--semantic-color-background-fill-selected: var(--prism-accent);
+		--semantic-color-background-fill-selected-hover: var(--prism-key-hover);
+		--semantic-color-background-fill-selected-active: var(--prism-key-down);
+		--semantic-color-background-switch: var(--prism-muted);
+		--semantic-color-background-switch-selected: var(--prism-accent);
+		--semantic-color-background-switch-knob: var(--prism-on);
+		--semantic-color-border-primary: var(--prism-edge);
+		--semantic-color-border-secondary: var(--prism-line);
+		--semantic-color-border-edge: var(--prism-line);
+		--semantic-color-focus-halo: var(--prism-accent);
+		--semantic-color-focus-ring: var(--prism-accent);
+		--semantic-color-text-primary: var(--prism-ink);
+		--semantic-color-text-secondary: var(--prism-muted);
+		--semantic-color-text-link: var(--prism-link);
+		--semantic-color-text-on-inverse-fill: var(--prism-base);
+		--semantic-color-text-on-primary-fill: var(--prism-on);
+		--semantic-color-text-on-secondary-fill: var(--prism-ink);
+		--semantic-color-icon-on-selected-fill: var(--prism-on);
+		--semantic-color-icon-primary: var(--prism-ink);
+		--semantic-color-icon-secondary: var(--prism-muted);
+		--semantic-color-icon-link: var(--prism-link);
+		--semantic-color-text-code: var(--prism-ink);
+		--semantic-color-text-code-keyword: var(--prism-link);
+		--semantic-color-text-code-variable: var(--prism-ink);
+		--semantic-color-text-code-function: var(--prism-accent);
+		--semantic-color-text-code-string: var(--prism-string);
+		--semantic-color-text-code-type: var(--prism-green);
+		--semantic-color-text-code-number: var(--prism-gold);
+		--semantic-color-text-code-comment: var(--prism-muted);
+		--semantic-color-text-code-punctuation: var(--prism-muted);
+		--semantic-color-text-negative: var(--prism-red);
+		--semantic-color-icon-negative: var(--prism-red);
+		--semantic-color-border-negative: var(--prism-red);
+		--semantic-color-background-fill-primary-negative: var(--prism-red);
+		--semantic-color-background-fill-primary-negative-hover: color-mix(
+			in oklch,
+			var(--prism-red),
+			var(--prism-ink) 15%
+		);
+		--semantic-color-background-fill-primary-negative-active: color-mix(
+			in oklch,
+			var(--prism-red),
+			var(--prism-ink) 25%
+		);
+		--semantic-color-background-fill-secondary-negative: color-mix(in oklch, var(--prism-red) 9%, var(--prism-base));
+		--semantic-color-background-fill-secondary-negative-hover: var(--prism-over);
+		--semantic-color-background-fill-secondary-negative-active: var(--prism-down);
+		--semantic-color-text-on-secondary-fill-negative: var(--prism-ink);
+		--semantic-color-text-positive: var(--prism-green);
+		--semantic-color-icon-positive: var(--prism-green);
+		--semantic-color-border-positive: var(--prism-green);
+		--semantic-color-background-fill-primary-positive: var(--prism-green);
+		--semantic-color-background-fill-primary-positive-hover: color-mix(
+			in oklch,
+			var(--prism-green),
+			var(--prism-ink) 15%
+		);
+		--semantic-color-background-fill-primary-positive-active: color-mix(
+			in oklch,
+			var(--prism-green),
+			var(--prism-ink) 25%
+		);
+		--semantic-color-background-fill-secondary-positive: color-mix(
+			in oklch,
+			var(--prism-green) 9%,
+			var(--prism-base)
+		);
+		--semantic-color-background-fill-secondary-positive-hover: var(--prism-over);
+		--semantic-color-background-fill-secondary-positive-active: var(--prism-down);
+		--semantic-color-text-on-secondary-fill-positive: var(--prism-ink);
+		--semantic-color-text-warning: var(--prism-gold);
+		--semantic-color-icon-warning: var(--prism-gold);
+		--semantic-color-border-warning: var(--prism-gold);
+		--semantic-color-background-fill-primary-warning: var(--prism-gold);
+		--semantic-color-background-fill-primary-warning-hover: color-mix(
+			in oklch,
+			var(--prism-gold),
+			var(--prism-ink) 15%
+		);
+		--semantic-color-background-fill-primary-warning-active: color-mix(
+			in oklch,
+			var(--prism-gold),
+			var(--prism-ink) 25%
+		);
+		--semantic-color-background-fill-secondary-warning: color-mix(in oklch, var(--prism-gold) 9%, var(--prism-base));
+		--semantic-color-background-fill-secondary-warning-hover: var(--prism-over);
+		--semantic-color-background-fill-secondary-warning-active: var(--prism-down);
+		--semantic-color-text-on-secondary-fill-warning: var(--prism-ink);
+		--semantic-color-text-information: var(--prism-link);
+		--semantic-color-icon-information: var(--prism-link);
+		--semantic-color-border-information: var(--prism-link);
+		--semantic-color-background-fill-primary-information: var(--prism-link);
+		--semantic-color-background-fill-primary-information-hover: color-mix(
+			in oklch,
+			var(--prism-link),
+			var(--prism-ink) 15%
+		);
+		--semantic-color-background-fill-primary-information-active: color-mix(
+			in oklch,
+			var(--prism-link),
+			var(--prism-ink) 25%
+		);
+		--semantic-color-background-fill-secondary-information: color-mix(
+			in oklch,
+			var(--prism-link) 9%,
+			var(--prism-base)
+		);
+		--semantic-color-background-fill-secondary-information-hover: var(--prism-over);
+		--semantic-color-background-fill-secondary-information-active: var(--prism-down);
+		--semantic-color-text-on-secondary-fill-information: var(--prism-ink);
+		/* Studio 1.1 palettes, if present. Shared values keep its details and status indicators legible. */
+		--studio-paper: var(--prism-base);
+		--studio-rail: var(--prism-side);
+		--studio-well: var(--prism-well);
+		--studio-panel: var(--prism-panel);
+		--studio-border: var(--prism-line);
+		--studio-edge: var(--prism-edge);
+		--studio-track: var(--prism-edge);
+		--studio-ink: var(--prism-ink);
+		--studio-body: var(--prism-ink);
+		--studio-muted: var(--prism-muted);
+		--studio-accent: var(--prism-accent);
+		--studio-jade: var(--prism-link);
+		--studio-rose: var(--prism-red);
+		--studio-selection: var(--prism-mark);
+		--studio-prompt: var(--prism-panel);
+		--studio-detail: var(--prism-accent);
+		--studio-fn: var(--prism-accent);
+		--studio-new: var(--prism-panel);
+		--studio-prompt-line: var(--prism-accent);
+		--studio-editor-focus: var(--prism-accent);
+		--studio-string: var(--prism-string);
+		--studio-type: var(--prism-green);
+		--studio-number: var(--prism-gold);
+		--studio-ui: var(--prism-ui);
+		--studio-size: var(--prism-size);
+		--studio-mono: var(--prism-mono);
+		--night-steps: var(--prism-side);
+		--night-overlay: var(--prism-panel);
+		--night-alert: var(--prism-red);
+		--night-error: var(--prism-base);
+
+		& ::selection {
+			background: var(--prism-accent);
+			color: var(--prism-on);
+		}
+		& [data-coding-sidebar],
+		& [data-coding-drawer-kept],
+		& [data-coding-rail-foot],
+		& [data-pane-tabs],
+		& [data-coding-rail],
+		& [data-coding-strip] {
+			background: var(--prism-side);
+			--semantic-color-background-canvas: var(--prism-side);
+		}
+		& [data-coding-rail-actions] :is([data-coding-new], [data-coding-new-more]) {
+			color: var(--prism-accent);
+		}
+		& [data-coding-rail] div:has(> :is([data-coding-row], [data-coding-thing])[aria-current="page"]) {
+			background: var(--prism-mark);
+			border-radius: var(--prism-radius);
+		}
+		& [data-coding-rail] [aria-current="page"] [data-coding-row-name] {
+			color: var(--prism-ink);
+			font-weight: 620;
+		}
+		& [data-command-menu] [data-command-row][data-highlighted] {
+			background: var(--prism-mark);
+			outline: 1px solid var(--prism-edge);
+		}
+		& [data-transcript-user="own"][data-align="end"] > div:first-child {
+			background-color: var(--prism-panel);
+			color: var(--prism-ink);
+			border-radius: var(--prism-radius);
+			font-family: var(--prism-ui);
+		}
+		& [data-transcript-markdown],
+		& [data-transcript-markdown] :is(p, li, td, th) {
+			font-family: var(--prism-text);
+			font-size: var(--prism-size);
+			line-height: 1.55;
+		}
+		& [data-transcript-markdown] :is(h1, h2, h3, h4, h5, h6) {
+			font-family: var(--prism-text);
+		}
+		& [data-code-snippet][data-variant="block"] {
+			--semantic-color-background-fill-secondary: var(--prism-well);
+			background: var(--prism-well);
+			border-radius: var(--prism-radius);
+		}
+		& [data-composer] [data-composer-field] {
+			background-color: var(--prism-panel);
+			border-color: var(--prism-edge);
+			caret-color: var(--prism-accent);
+			border-radius: var(--prism-radius);
+		}
+		& [data-composer-field] [data-message] {
+			font-family: var(--prism-ui);
+		}
+		& [data-composer-field] [data-composer-send]:enabled {
+			background-color: var(--prism-accent);
+			color: var(--prism-on);
+		}
+		& [data-composer-field] [data-composer-send]:enabled:active {
+			background-color: var(--prism-key-down);
+		}
+		@media (hover: hover) and (pointer: fine) {
+			& [data-composer-field] [data-composer-send]:enabled:hover {
+				background-color: var(--prism-key-hover);
+			}
+		}
+	}
+}

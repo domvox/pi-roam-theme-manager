@@ -1,0 +1,46 @@
+{
+	"name": "pi-roam-theme-manager",
+	"version": "1.1.0",
+	"description": "Explore 24 themes, preview them in Pi, customize colors and typography, and share themes as JSON. English and Polish.",
+	"keywords": [
+		"pi-roam-plugin"
+	],
+	"license": "MIT",
+	"type": "module",
+	"engines": {
+		"node": ">=26.15.1"
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-roam": "~1.12.0"
+	},
+	"devDependencies": {
+		"@earendil-works/pi-roam": "1.12.0",
+		"@biomejs/biome": "2.3.5",
+		"@types/node": "22.19.19",
+		"typescript": "7.1.1-rc"
+	},
+	"scripts": {
+		"format": "biome check --write .",
+		"check": "tsc -p . && biome check --error-on-warnings . && pi-roam plugin check .",
+		"test": "node --test \"test/*.test.ts\""
+	},
+	"private": true,
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/domvox/pi-roam-theme-manager.git"
+	},
+	"files": [
+		"*.ts",
+		"*.tsx",
+		"*.css",
+		"plugin.json",
+		"biome.json",
+		"tsconfig.json",
+		"test/",
+		"INSTALL.md",
+		"CHANGELOG.md",
+		"TESTED.md",
+		"NOTICES.md",
+		"media/"
+	]
+}

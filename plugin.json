@@ -1,0 +1,9 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "local.prism",
+	"version": "1.1.0",
+	"title": "Theme Manager",
+	"description": "Explore 24 themes, preview them in Pi, customize colors and typography, and share themes as JSON. English and Polish.",
+	"icon": "shapes",
+	"requires": ["pi.chrome", "pi.commands"]
+}
